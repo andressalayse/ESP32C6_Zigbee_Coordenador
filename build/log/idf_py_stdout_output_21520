@@ -1,0 +1,93 @@
+[1/5] cmd.exe /C "cd /D F:\workspace2\ESP32C6_Zigbee_Coordenador\build\esp-idf\esptool_py && F:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe F:/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 partition --type app F:/workspace2/ESP32C6_Zigbee_Coordenador/build/partition_table/partition-table.bin F:/workspace2/ESP32C6_Zigbee_Coordenador/build/esp_zigbee_gateway.bin"
+esp_zigbee_gateway.bin binary size 0x176f40 bytes. Smallest app partition is 0x200000 bytes. 0x890c0 bytes (27%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D F:\workspace2\ESP32C6_Zigbee_Coordenador\build\bootloader\esp-idf\esptool_py && F:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe F:/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 F:/workspace2/ESP32C6_Zigbee_Coordenador/build/bootloader/bootloader.bin"
+Bootloader binary size 0x54e0 bytes. 0x2b20 bytes (34%) free.
+[2/3] cmd.exe /C "cd /D F:\Espressif\frameworks\esp-idf-v5.3.1\components\esptool_py && F:\Espressif\tools\cmake\3.24.0\bin\cmake.exe -D IDF_PATH=F:/Espressif/frameworks/esp-idf-v5.3.1 -D SERIAL_TOOL=F:/Espressif/python_env/idf5.3_py3.11_env/Scripts/python.exe;;F:/Espressif/frameworks/esp-idf-v5.3.1/components/esptool_py/esptool/esptool.py;--chip;esp32c6 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=F:/workspace2/ESP32C6_Zigbee_Coordenador/build -P F:/Espressif/fresptool.py --chip esp32c6 -p COM7 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x10000 esp_zigbee_gateway.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port COM7
+Connecting....
+Chip is ESP32-C6 (QFN40) (revision v0.2)
+Features: WiFi 6, BT 5, IEEE802.15.4
+Crystal is 40MHz
+MAC: 58:8c:81:ff:fe:37:b9:8c
+BASE MAC: 58:8c:81:37:b9:8c
+MAC_EXT: ff:fe
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x00186fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 21728 bytes to 13110...
+Writing at 0x00000000... (100 %)
+Wrote 21728 bytes (13110 compressed) at 0x00000000 in 0.7 seconds (effective 235.2 kbit/s)...
+Hash of data verified.
+Compressed 1535808 bytes to 865275...
+Writing at 0x00010000... (1 %)
+Writing at 0x0001f8c5... (3 %)
+Writing at 0x0002c3a3... (5 %)
+Writing at 0x00032729... (7 %)
+Writing at 0x00037846... (9 %)
+Writing at 0x00041b2f... (11 %)
+Writing at 0x000480f8... (13 %)
+Writing at 0x0004f1d2... (15 %)
+Writing at 0x00056124... (16 %)
+Writing at 0x0005e209... (18 %)
+Writing at 0x00065d90... (20 %)
+Writing at 0x0006ddec... (22 %)
+Writing at 0x00074edc... (24 %)
+Writing at 0x0007c5b2... (26 %)
+Writing at 0x00083c47... (28 %)
+Writing at 0x0008ad2f... (30 %)
+Writing at 0x000920ff... (32 %)
+Writing at 0x000996f4... (33 %)
+Writing at 0x000a0dea... (35 %)
+Writing at 0x000a8968... (37 %)
+Writing at 0x000b044d... (39 %)
+Writing at 0x000b7702... (41 %)
+Writing at 0x000be4f6... (43 %)
+Writing at 0x000c53e9... (45 %)
+Writing at 0x000cc580... (47 %)
+Writing at 0x000d3cc9... (49 %)
+Writing at 0x000db26d... (50 %)
+Writing at 0x000e1fbd... (52 %)
+Writing at 0x000e8f86... (54 %)
+Writing at 0x000ef6ef... (56 %)
+Writing at 0x000f5fa9... (58 %)
+Writing at 0x000fc847... (60 %)
+Writing at 0x00102cd4... (62 %)
+Writing at 0x001093ee... (64 %)
+Writing at 0x0010f56e... (66 %)
+Writing at 0x001151ba... (67 %)
+Writing at 0x0011b373... (69 %)
+Writing at 0x001214a2... (71 %)
+Writing at 0x001275a4... (73 %)
+Writing at 0x0012d77d... (75 %)
+Writing at 0x001334d2... (77 %)
+Writing at 0x0013999f... (79 %)
+Writing at 0x001404be... (81 %)
+Writing at 0x00147715... (83 %)
+Writing at 0x0014e296... (84 %)
+Writing at 0x00155531... (86 %)
+Writing at 0x0015b816... (88 %)
+Writing at 0x00161ad5... (90 %)
+Writing at 0x001680b4... (92 %)
+Writing at 0x0016dfe7... (94 %)
+Writing at 0x0017450e... (96 %)
+Writing at 0x0017a816... (98 %)
+Writing at 0x00180382... (100 %)
+Wrote 1535808 bytes (865275 compressed) at 0x00010000 in 23.7 seconds (effective 519.0 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 136...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (136 compressed) at 0x00008000 in 0.1 seconds (effective 406.0 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+ameworks/esp-idf-v5.3.1/components/esptool_py/run_serial_tool.cmake"

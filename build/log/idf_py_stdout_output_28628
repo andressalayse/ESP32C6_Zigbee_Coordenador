@@ -1,0 +1,2294 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x6c (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x1804
+load:0x4086c110,len:0xe2c
+load:0x4086e610,len:0x2e58
+entry 0x4086c11a
+[0;32mI (23) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Feb 28 2026 00:24:07[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c6: SPI Flash Size : 16MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (73) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (80) boot:  3 zb_storage       Unknown data     01 81 00210000 00004000[0m
+[0;32mI (87) boot:  4 zb_fct           Unknown data     01 81 00214000 00000400[0m
+[0;32mI (95) boot: End of partition table[0m
+[0;32mI (99) esp_image: segment 0: paddr=00010020 vaddr=42130020 size=31ad4h (203476) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=00041afc vaddr=40800000 size=0e51ch ( 58652) load[0m
+[0;32mI (164) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=1267cch (1206220) map[0m
+[0;32mI (413) esp_image: segment 3: paddr=001767f4 vaddr=4080e51c size=0cfb8h ( 53176) load[0m
+[0;32mI (427) esp_image: segment 4: paddr=001837b4 vaddr=4081b4e0 size=03774h ( 14196) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (438) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Unicore app[0m
+[0;32mI (458) cpu_start: Pro cpu start user code[0m
+[0;32mI (458) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (459) app_init: Application information:[0m
+[0;32mI (461) app_init: Project name:     esp_zigbee_gateway[0m
+[0;32mI (467) app_init: App version:      1[0m
+[0;32mI (471) app_init: Compile time:     Feb 28 2026 00:23:20[0m
+[0;32mI (477) app_init: ELF file SHA256:  7ccc0ce37...[0m
+[0;32mI (483) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (488) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (493) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (510) heap_init: At 4082D510 len 0004F100 (316 KiB): RAM[0m
+[0;32mI (516) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (522) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (529) spi_flash: detected chip: generic[0m
+[0;32mI (533) spi_flash: flash io: dio[0m
+[0;33mW (537) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (548) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (554) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (572) ZIGBEE_COORDINATOR: ╔═════════════════════════════╗[0m
+[0;32mI (582) ZIGBEE_COORDINATOR: ║     SISTEMA - LÂMPADAS      ║[0m
+[0;32mI (582) ZIGBEE_COORDINATOR: ║  4 mesas × 2 lâmpadas     ║[0m
+[0;32mI (592) ZIGBEE_COORDINATOR: ╚═════════════════════════════╝[0m
+[0;32mI (622) ZIGBEE_COORDINATOR:   Mesa 1: Modo=Personalizado, RGB=(38,246,46)[0m
+[0;32mI (622) ZIGBEE_COORDINATOR:   Mesa 2: Modo=Personalizado, RGB=(185,36,39)[0m
+[0;32mI (632) ZIGBEE_COORDINATOR:   Mesa 3: Modo=Personalizado, RGB=(137,226,46)[0m
+[0;32mI (642) ZIGBEE_COORDINATOR:   Mesa 4: Modo=Personalizado, RGB=(176,222,207)[0m
+[0;32mI (642) ZIGBEE_COORDINATOR: ✓ 8 lâmpada(s) de mesa carregada(s)[0m
+[0;32mI (652) ZIGBEE_COORDINATOR:   - Mesa1_L1: 0x7996[0m
+[0;32mI (662) ZIGBEE_COORDINATOR:   - Mesa1_L2: 0xceed[0m
+[0;32mI (662) ZIGBEE_COORDINATOR:   - Mesa2_L1: 0x7e85[0m
+[0;32mI (672) ZIGBEE_COORDINATOR:   - Mesa2_L2: 0x306f[0m
+[0;32mI (672) ZIGBEE_COORDINATOR:   - Mesa3_L1: 0x49a2[0m
+[0;32mI (682) ZIGBEE_COORDINATOR:   - Mesa3_L2: 0x366f[0m
+[0;32mI (682) ZIGBEE_COORDINATOR:   - Mesa4_L1: 0xfa2c[0m
+[0;32mI (692) ZIGBEE_COORDINATOR:   - Mesa4_L2: 0x9e4c[0m
+[0;32mI (692) ZIGBEE_COORDINATOR: ✓ 1 tomada(s) carregada(s)[0m
+[0;32mI (702) ZIGBEE_COORDINATOR:   - Tomada_1: 0xdba4[0m
+[0;32mI (702) ZIGBEE_COORDINATOR: ✅ I2C: SDA=6 SCL=7[0m
+[0;32mI (712) ZIGBEE_COORDINATOR: 🕐 RTC: 04:10:21  22/04/2026[0m
+[0;32mI (722) ZIGBEE_COORDINATOR: 🌡️ CCT inicial: 222 mireds (~4505K)[0m
+[0;32mI (722) ZIGBEE_COORDINATOR: ╔═══════════════════════════════════════╗[0m
+[0;32mI (742) ZIGBEE_COORDINATOR: ║          Coordenador Zigbee           ║[0m
+[0;32mI (742) ZIGBEE_COORDINATOR: ╚═══════════════════════════════════════╝[0m
+[0;32mI (762) phy_init: phy_version 310,dde1ba9,Jun  4 2024,16:38:11[0m
+[0;32mI (842) phy: libbtbb version: 04952fd, Jun  4 2024, 16:38:26[0m
+[0;32mI (852) ZIGBEE_COORDINATOR: ⏳ Aguardando 40s para Zigbee...[0m
+[0;32mI (862) ZIGBEE_COORDINATOR: ✅ Rede Zigbee formada (Canal 25)[0m
+[0;32mI (1452) ZIGBEE_COORDINATOR: ✅ Zigbee pronto![0m
+[0;32mI (40852) ZIGBEE_COORDINATOR: ✅ Zigbee OK! Ligando WiFi...[0m
+[0;32mI (40852) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (40852) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (40862) wifi:wifi driver task: 4083b890, prio:23, stack:6656, core=0[0m
+[0;32mI (40862) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (40862) wifi:wifi certification version: v7.0[0m
+[0;32mI (40862) wifi:config NVS flash: enabled[0m
+[0;32mI (40872) wifi:config nano formating: disabled[0m
+[0;32mI (40872) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band:0x1[0m
+[0;32mI (40882) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (40882) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (40892) wifi:Init management short buffer num: 32[0m
+[0;32mI (40892) wifi:Init dynamic tx buffer num: 16[0m
+[0;32mI (40902) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (40902) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)[0m
+[0;32mI (40912) wifi:Init static rx buffer num: 6[0m
+[0;32mI (40912) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (40922) wifi_init: accept mbox: 6[0m
+[0;32mI (40922) wifi_init: tcpip mbox: 32[0m
+[0;32mI (40922) wifi_init: udp mbox: 6[0m
+[0;32mI (40932) wifi_init: tcp mbox: 6[0m
+[0;32mI (40932) wifi_init: tcp tx win: 5760[0m
+[0;32mI (40942) wifi_init: tcp rx win: 5760[0m
+[0;32mI (40942) wifi_init: tcp mss: 1440[0m
+[0;32mI (40942) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (40952) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (40952) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (40982) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;33mW (40982) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (40982) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (40992) wifi:(agc)0x600a7128:0xd21f0c20, min.avgNF:0xce->0xd2(dB), RCalCount:0x1f0, min.RRssi:0xc20(-62.00)[0m
+[0;33mW (41002) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (41002) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (41002) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (41012) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (41012) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (41012) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (41022) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (41022) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (41022) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (41032) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (41032) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (41032) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (41042) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (41042) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (41052) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (41052) wifi:enable tsf[0m
+[0;32mI (46462) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (46462) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (46472) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (46472) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (46482) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (46482) wifi:(trc)phytype:CBW20-LGI, snr:35, maxRate:130, highestRateIdx:1[0m
+[0;33mW (46482) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (46492) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:35, ampduState:wait operational[0m
+[0;32mI (46512) wifi:ifidx:0, rssi:-61, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (46522) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (46532) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (46532) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-61[0m
+[0;32mI (46552) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (46552) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (46552) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (46562) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (47572) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (47572) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;32mI (48012) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (48072) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado ignorado (boot)[0m
+[0;32mI (48082) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado ignorado (boot)[0m
+[0;32mI (48092) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado ignorado (boot)[0m
+[0;32mI (48102) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado ignorado (boot)[0m
+[0;32mI (56062) ZIGBEE_COORDINATOR: ✓ Task de controle iniciada (4 mesas × 2 lâmpadas)[0m
+[0;32mI (56062) ZIGBEE_COORDINATOR: ✅ Sistema iniciado![0m
+[0;32mI (56062) main_task: Returned from app_main()[0m
+[0;32mI (56162) ZIGBEE_COORDINATOR: ✅ MQTT conectado![0m
+[0;32mI (56162) ZIGBEE_COORDINATOR: 🎨 Mesa 1: Restaurando RGB (38,246,46)[0m
+[0;32mI (56162) wifi:state: run -> init (0x0)[0m
+[0;32mI (56172) wifi:pm stop, total sleep time: 0 us / 9611721 us[0m
+
+[0;32mI (56172) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;31mE (56182) transport_base: poll_read select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;31mE (56182) mqtt_client: Poll read error: 119, aborting connection[0m
+[0;32mI (56212) wifi:flush txq[0m
+[0;32mI (56212) wifi:stop sw txq[0m
+[0;32mI (56212) wifi:lmac stop hw txq[0m
+[0;33mW (56852) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (56852) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (56852) wifi:(agc)0x600a7128:0xd20a8a18, min.avgNF:0xce->0xd2(dB), RCalCount:0xa8, min.RRssi:0xa18(-94.50)[0m
+[0;33mW (56862) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (56862) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (56872) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (56872) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (56882) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (56882) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (56882) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (56892) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (56892) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (56892) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (56902) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (56902) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (56902) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (56912) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (56912) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (56922) wifi:enable tsf[0m
+[0;32mI (56952) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (56952) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (56952) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (56962) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (56962) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (56962) wifi:(trc)phytype:CBW20-LGI, snr:38, maxRate:130, highestRateIdx:1[0m
+[0;33mW (56972) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (56982) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:38, ampduState:wait operational[0m
+[0;32mI (56992) wifi:ifidx:0, rssi:-58, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (57002) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (57022) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (57022) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-58[0m
+[0;32mI (57022) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (57032) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (57042) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (57192) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (57582) ZIGBEE_COORDINATOR: 🎨 Mesa 2: Restaurando RGB (185,36,39)[0m
+[0;32mI (57582) wifi:state: run -> init (0x0)[0m
+[0;32mI (57652) wifi:pm stop, total sleep time: 0 us / 607273 us[0m
+
+[0;32mI (57652) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (57682) wifi:flush txq[0m
+[0;32mI (57682) wifi:stop sw txq[0m
+[0;32mI (57682) wifi:lmac stop hw txq[0m
+[0;33mW (58322) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (58322) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (58322) wifi:(agc)0x600a7128:0xd20c8a08, min.avgNF:0xce->0xd2(dB), RCalCount:0xc8, min.RRssi:0xa08(-95.50)[0m
+[0;33mW (58332) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (58332) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (58342) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (58342) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (58342) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (58352) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (58352) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (58362) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (58362) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (58362) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (58372) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (58372) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (58372) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (58382) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (58382) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (58392) wifi:enable tsf[0m
+[0;32mI (58402) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (58402) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (58412) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (58422) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (58432) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (58432) wifi:(trc)phytype:CBW20-LGI, snr:39, maxRate:130, highestRateIdx:1[0m
+[0;33mW (58432) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (58432) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:39, ampduState:wait operational[0m
+[0;32mI (58442) wifi:ifidx:0, rssi:-57, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (58462) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (58472) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (58472) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-57[0m
+[0;32mI (58482) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (58482) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (58492) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (58632) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (59042) ZIGBEE_COORDINATOR: 🎨 Mesa 3: Restaurando RGB (137,226,46)[0m
+[0;32mI (59042) wifi:state: run -> init (0x0)[0m
+[0;32mI (59052) wifi:pm stop, total sleep time: 0 us / 551782 us[0m
+
+[0;32mI (59052) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (59092) wifi:flush txq[0m
+[0;32mI (59092) wifi:stop sw txq[0m
+[0;32mI (59092) wifi:lmac stop hw txq[0m
+[0;31mE (59192) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (59192) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (59192) mqtt_client: Error transport connect[0m
+[0;31mE (59192) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (59732) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (59732) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (59732) wifi:(agc)0x600a7128:0xd2032a0c, min.avgNF:0xce->0xd2(dB), RCalCount:0x32, min.RRssi:0xa0c(-95.25)[0m
+[0;33mW (59742) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (59742) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (59752) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (59752) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (59752) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (59762) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (59762) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (59772) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (59772) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (59772) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (59782) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (59782) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (59782) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (59792) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (59792) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (59802) wifi:enable tsf[0m
+[0;32mI (59922) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (59922) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (59932) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (59942) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (59942) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (59942) wifi:(trc)phytype:CBW20-LGI, snr:40, maxRate:130, highestRateIdx:1[0m
+[0;33mW (59942) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (59952) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:40, ampduState:wait operational[0m
+[0;32mI (59962) wifi:ifidx:0, rssi:-56, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (59982) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (59992) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (59992) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-56[0m
+[0;32mI (60002) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (60002) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (60012) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (60062) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (60492) ZIGBEE_COORDINATOR: 🎨 Mesa 4: Restaurando RGB (176,222,207)[0m
+[0;32mI (60492) wifi:state: run -> init (0x0)[0m
+[0;32mI (60502) wifi:pm stop, total sleep time: 0 us / 482031 us[0m
+
+[0;32mI (60502) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (60532) wifi:flush txq[0m
+[0;32mI (60532) wifi:stop sw txq[0m
+[0;32mI (60532) wifi:lmac stop hw txq[0m
+[0;33mW (61172) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (61172) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (61172) wifi:(agc)0x600a7128:0xd2183a0a, min.avgNF:0xce->0xd2(dB), RCalCount:0x183, min.RRssi:0xa0a(-95.38)[0m
+[0;33mW (61182) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (61192) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (61192) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (61192) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (61202) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (61202) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (61202) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (61212) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (61212) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (61212) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (61222) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (61222) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (61232) wifi:11ax coex: WDEVAX_PTI0(0x00000000), WDEVAX_PTI1(0x00000000).[0m
+
+[0;33mW (61232) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (61242) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (61242) wifi:enable tsf[0m
+[0;31mE (61252) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;32mI (61252) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (61262) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (61262) wifi:state: init -> auth (0xb0)[0m
+[0;31mE (61272) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (61272) mqtt_client: Error transport connect[0m
+[0;31mE (61282) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (61282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (61302) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (61302) wifi:(trc)phytype:CBW20-LGI, snr:40, maxRate:130, highestRateIdx:1[0m
+[0;33mW (61302) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (61312) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:40, ampduState:wait operational[0m
+[0;32mI (61322) wifi:ifidx:0, rssi:-56, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (61332) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (61342) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (61352) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-56[0m
+[0;32mI (61352) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (61362) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (61372) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (61492) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (61942) wifi:state: run -> init (0x0)[0m
+[0;32mI (61952) wifi:pm stop, total sleep time: 0 us / 577800 us[0m
+
+[0;32mI (61952) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (61982) wifi:flush txq[0m
+[0;32mI (61982) wifi:stop sw txq[0m
+[0;32mI (61982) wifi:lmac stop hw txq[0m
+[0;33mW (62272) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (62272) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (62272) wifi:(agc)0x600a7128:0xd21bfa1a, min.avgNF:0xce->0xd2(dB), RCalCount:0x1bf, min.RRssi:0xa1a(-94.38)[0m
+[0;33mW (62282) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (62282) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (62292) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (62292) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (62292) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (62302) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (62302) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (62312) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (62312) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (62312) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (62322) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (62322) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (62322) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (62332) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (62332) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (62342) wifi:enable tsf[0m
+[0;33mW (62892) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (62892) wifi:flush txq[0m
+[0;32mI (62892) wifi:stop sw txq[0m
+[0;32mI (62892) wifi:lmac stop hw txq[0m
+[0;33mW (63182) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (63182) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (63182) wifi:(agc)0x600a7128:0xd20e8a22, min.avgNF:0xce->0xd2(dB), RCalCount:0xe8, min.RRssi:0xa22(-93.88)[0m
+[0;33mW (63192) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (63192) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (63202) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (63202) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (63202) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (63212) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (63212) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (63222) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (63222) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (63222) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (63232) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (63232) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (63232) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (63242) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (63242) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (63252) wifi:enable tsf[0m
+[0;31mE (63342) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (63342) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (63342) mqtt_client: Error transport connect[0m
+[0;31mE (63342) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (63802) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (63802) wifi:flush txq[0m
+[0;32mI (63802) wifi:stop sw txq[0m
+[0;32mI (63802) wifi:lmac stop hw txq[0m
+[0;33mW (64092) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (64092) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (64092) wifi:(agc)0x600a7128:0xd210aa2c, min.avgNF:0xce->0xd2(dB), RCalCount:0x10a, min.RRssi:0xa2c(-93.25)[0m
+[0;33mW (64102) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (64102) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (64112) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (64112) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (64122) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (64122) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (64122) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (64132) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (64132) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (64132) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (64142) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (64142) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (64142) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (64152) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (64152) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (64162) wifi:enable tsf[0m
+[0;32mI (64172) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (64172) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (64182) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (64192) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (64192) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (64192) wifi:(trc)phytype:CBW20-LGI, snr:39, maxRate:130, highestRateIdx:1[0m
+[0;33mW (64192) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (64202) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:39, ampduState:wait operational[0m
+[0;32mI (64212) wifi:ifidx:0, rssi:-57, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (64222) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (64242) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (64242) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-57[0m
+[0;32mI (64252) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (64252) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (64262) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (64362) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (64712) wifi:state: run -> init (0x0)[0m
+[0;32mI (64722) wifi:pm stop, total sleep time: 0 us / 453327 us[0m
+
+[0;32mI (64722) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (64752) wifi:flush txq[0m
+[0;32mI (64752) wifi:stop sw txq[0m
+[0;32mI (64752) wifi:lmac stop hw txq[0m
+[0;33mW (65042) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (65042) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (65042) wifi:(agc)0x600a7128:0xd2131a0a, min.avgNF:0xce->0xd2(dB), RCalCount:0x131, min.RRssi:0xa0a(-95.38)[0m
+[0;33mW (65052) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (65052) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (65062) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (65062) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (65062) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (65072) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (65072) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (65082) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (65082) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (65082) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (65092) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (65092) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (65092) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (65102) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (65102) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (65112) wifi:enable tsf[0m
+[0;32mI (65122) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (65122) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (65132) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (65142) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (65142) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (65142) wifi:(trc)phytype:CBW20-LGI, snr:40, maxRate:130, highestRateIdx:1[0m
+[0;33mW (65142) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (65152) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:40, ampduState:wait operational[0m
+[0;32mI (65162) wifi:ifidx:0, rssi:-56, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (65172) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (65192) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (65192) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-56[0m
+[0;32mI (65202) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (65202) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (65212) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (65392) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (65662) wifi:state: run -> init (0x0)[0m
+[0;32mI (65672) wifi:pm stop, total sleep time: 0 us / 453601 us[0m
+
+[0;32mI (65672) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (65702) wifi:flush txq[0m
+[0;32mI (65702) wifi:stop sw txq[0m
+[0;32mI (65702) wifi:lmac stop hw txq[0m
+[0;33mW (65822) ZIGBEE_COORDINATOR: 📋 REPORT: Mesa2_L1 Level 180 → 254[0m
+[0;33mW (65992) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (65992) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (65992) wifi:(agc)0x600a7128:0xd212da1a, min.avgNF:0xce->0xd2(dB), RCalCount:0x12d, min.RRssi:0xa1a(-94.38)[0m
+[0;33mW (66002) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (66002) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (66012) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (66012) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (66012) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (66022) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (66022) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (66032) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (66032) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (66032) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (66042) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (66042) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (66042) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (66052) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (66052) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (66062) wifi:enable tsf[0m
+[0;31mE (66352) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (66352) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (66352) mqtt_client: Error transport connect[0m
+[0;31mE (66352) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (66612) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (66612) wifi:flush txq[0m
+[0;32mI (66612) wifi:stop sw txq[0m
+[0;32mI (66612) wifi:lmac stop hw txq[0m
+[0;33mW (66902) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (66902) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (66902) wifi:(agc)0x600a7128:0xd2173a1a, min.avgNF:0xce->0xd2(dB), RCalCount:0x173, min.RRssi:0xa1a(-94.38)[0m
+[0;33mW (66912) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (66912) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (66922) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (66922) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (66922) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (66932) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (66932) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (66942) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (66942) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (66942) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (66952) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (66952) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (66952) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (66962) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (66962) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (66972) wifi:enable tsf[0m
+[0;33mW (67532) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (67532) wifi:flush txq[0m
+[0;32mI (67532) wifi:stop sw txq[0m
+[0;32mI (67532) wifi:lmac stop hw txq[0m
+[0;33mW (67822) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (67822) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (67822) wifi:(agc)0x600a7128:0xd2166a12, min.avgNF:0xce->0xd2(dB), RCalCount:0x166, min.RRssi:0xa12(-94.88)[0m
+[0;33mW (67832) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (67832) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (67842) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (67842) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (67842) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (67852) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (67852) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (67862) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (67862) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (67862) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (67872) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (67872) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (67872) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (67882) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (67882) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (67892) wifi:enable tsf[0m
+[0;32mI (67902) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (67902) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (67912) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (67922) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (67922) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (67922) wifi:(trc)phytype:CBW20-LGI, snr:40, maxRate:130, highestRateIdx:1[0m
+[0;33mW (67932) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (67932) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:40, ampduState:wait operational[0m
+[0;32mI (67952) wifi:ifidx:0, rssi:-56, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (67962) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (67982) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (67982) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-56[0m
+[0;32mI (67982) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (67982) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (68002) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (68052) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (68442) wifi:state: run -> init (0x0)[0m
+[0;32mI (68452) wifi:pm stop, total sleep time: 0 us / 450238 us[0m
+
+[0;32mI (68452) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (68492) wifi:flush txq[0m
+[0;32mI (68492) wifi:stop sw txq[0m
+[0;32mI (68492) wifi:lmac stop hw txq[0m
+[0;32mI (68572) ZIGBEE_COORDINATOR: ✅ Mesa4_L2 = ON[0m
+[0;33mW (68782) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (68782) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (68782) wifi:(agc)0x600a7128:0xd2003a0a, min.avgNF:0xce->0xd2(dB), RCalCount:0x3, min.RRssi:0xa0a(-95.38)[0m
+[0;33mW (68792) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (68792) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (68802) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (68802) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (68802) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (68812) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (68812) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (68822) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (68822) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (68822) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (68832) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (68832) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (68832) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (68842) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (68842) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (68852) wifi:enable tsf[0m
+[0;32mI (68862) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (68862) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (68862) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (68882) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (68882) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (68882) wifi:(trc)phytype:CBW20-LGI, snr:40, maxRate:130, highestRateIdx:1[0m
+[0;33mW (68882) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (68892) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:40, ampduState:wait operational[0m
+[0;32mI (68902) wifi:ifidx:0, rssi:-56, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (68912) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (68932) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (68932) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-56[0m
+[0;32mI (68942) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (68942) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (68952) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (69072) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;31mE (69362) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (69362) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (69362) mqtt_client: Error transport connect[0m
+[0;31mE (69362) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (69402) wifi:state: run -> init (0x0)[0m
+[0;32mI (69412) wifi:pm stop, total sleep time: 0 us / 453728 us[0m
+
+[0;32mI (69412) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (69442) wifi:flush txq[0m
+[0;32mI (69442) wifi:stop sw txq[0m
+[0;32mI (69442) wifi:lmac stop hw txq[0m
+[0;33mW (69732) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (69732) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (69732) wifi:(agc)0x600a7128:0xd21a5a18, min.avgNF:0xce->0xd2(dB), RCalCount:0x1a5, min.RRssi:0xa18(-94.50)[0m
+[0;33mW (69742) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (69742) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (69752) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (69752) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (69752) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (69762) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (69762) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (69772) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (69772) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (69772) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (69782) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (69782) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (69782) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (69792) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (69792) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (69802) wifi:enable tsf[0m
+[0;32mI (69812) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (69812) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (69822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (69832) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (69832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (69832) wifi:(trc)phytype:CBW20-LGI, snr:39, maxRate:130, highestRateIdx:1[0m
+[0;33mW (69832) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (69842) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:39, ampduState:wait operational[0m
+[0;32mI (69852) wifi:ifidx:0, rssi:-57, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (69862) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (69882) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (69882) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-57[0m
+[0;32mI (69892) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (69892) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (69902) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (69912) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (70922) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (70922) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;32mI (72582) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (72622) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado ignorado (boot)[0m
+[0;32mI (72632) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado ignorado (boot)[0m
+[0;32mI (72642) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado ignorado (boot)[0m
+[0;32mI (72652) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado ignorado (boot)[0m
+[0;33mW (73352) ZIGBEE_COORDINATOR: ⚠️ Mesa1_L1 não respondeu (tentativa 1/2), reenviando...[0m
+[0;32mI (73352) wifi:state: run -> init (0x0)[0m
+[0;32mI (73362) wifi:pm stop, total sleep time: 0 us / 3453589 us[0m
+
+[0;32mI (73362) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;31mE (73362) transport_base: poll_read select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;31mE (73372) mqtt_client: Poll read error: 119, aborting connection[0m
+[0;32mI (73402) wifi:flush txq[0m
+[0;32mI (73402) wifi:stop sw txq[0m
+[0;32mI (73402) wifi:lmac stop hw txq[0m
+[0;32mI (73482) ZIGBEE_COORDINATOR: ✅ Mesa1_L1 = ON[0m
+[0;33mW (73692) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (73692) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (73692) wifi:(agc)0x600a7128:0xd20bda0e, min.avgNF:0xce->0xd2(dB), RCalCount:0xbd, min.RRssi:0xa0e(-95.12)[0m
+[0;33mW (73702) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (73702) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (73712) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (73712) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (73712) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (73722) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (73722) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (73732) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (73732) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (73732) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (73742) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (73742) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (73742) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (73752) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (73752) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (73762) wifi:enable tsf[0m
+[0;32mI (73802) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (73802) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (73802) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (73822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (73822) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (73822) wifi:(trc)phytype:CBW20-LGI, snr:40, maxRate:130, highestRateIdx:1[0m
+[0;33mW (73832) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (73832) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:40, ampduState:wait operational[0m
+[0;32mI (73842) wifi:ifidx:0, rssi:-56, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (73852) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (73872) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (73872) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-56[0m
+[0;32mI (73882) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (73882) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (73892) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (73992) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;33mW (74312) ZIGBEE_COORDINATOR: ⚠️ Mesa1_L2 não respondeu (tentativa 1/2), reenviando...[0m
+[0;32mI (74312) wifi:state: run -> init (0x0)[0m
+[0;32mI (74322) wifi:pm stop, total sleep time: 0 us / 422794 us[0m
+
+[0;32mI (74322) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (74362) wifi:flush txq[0m
+[0;32mI (74362) wifi:stop sw txq[0m
+[0;32mI (74362) wifi:lmac stop hw txq[0m
+[0;33mW (74652) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (74652) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (74652) wifi:(agc)0x600a7128:0xd213aa14, min.avgNF:0xce->0xd2(dB), RCalCount:0x13a, min.RRssi:0xa14(-94.75)[0m
+[0;33mW (74662) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (74662) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (74672) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (74672) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (74672) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (74682) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (74682) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (74692) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (74692) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (74692) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (74702) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (74702) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (74702) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (74712) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (74712) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (74722) wifi:enable tsf[0m
+[0;32mI (74762) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (74762) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (74762) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (74782) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (74782) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (74782) wifi:(trc)phytype:CBW20-LGI, snr:36, maxRate:130, highestRateIdx:1[0m
+[0;33mW (74782) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (74792) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:36, ampduState:wait operational[0m
+[0;32mI (74802) wifi:ifidx:0, rssi:-60, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (74812) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (74832) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (74832) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-60[0m
+[0;32mI (74842) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (74842) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (74852) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (75012) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;33mW (75272) ZIGBEE_COORDINATOR: ⚠️ Mesa2_L1 não respondeu (tentativa 1/2), reenviando...[0m
+[0;32mI (75272) wifi:state: run -> init (0x0)[0m
+[0;32mI (75282) wifi:pm stop, total sleep time: 0 us / 424063 us[0m
+
+[0;32mI (75282) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (75312) wifi:flush txq[0m
+[0;32mI (75312) wifi:stop sw txq[0m
+[0;32mI (75312) wifi:lmac stop hw txq[0m
+[0;32mI (75392) ZIGBEE_COORDINATOR: ✅ Mesa2_L1 = ON[0m
+[0;33mW (75602) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (75602) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (75602) wifi:(agc)0x600a7128:0xd21bfa12, min.avgNF:0xce->0xd2(dB), RCalCount:0x1bf, min.RRssi:0xa12(-94.88)[0m
+[0;33mW (75612) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (75612) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (75622) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (75622) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (75622) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (75632) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (75632) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (75642) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (75642) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (75642) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (75652) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (75652) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (75652) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (75662) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (75662) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (75672) wifi:enable tsf[0m
+[0;33mW (76222) ZIGBEE_COORDINATOR: ⚠️ Mesa2_L2 não respondeu (tentativa 1/2), reenviando...[0m
+[0;33mW (76222) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (76232) wifi:flush txq[0m
+[0;32mI (76232) wifi:stop sw txq[0m
+[0;32mI (76232) wifi:lmac stop hw txq[0m
+[0;31mE (76382) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (76382) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (76382) mqtt_client: Error transport connect[0m
+[0;31mE (76382) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (76522) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (76522) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (76522) wifi:(agc)0x600a7128:0xd2045800, min.avgNF:0xce->0xd2(dB), RCalCount:0x45, min.RRssi:0x800(-128.00)[0m
+[0;33mW (76532) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (76532) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (76542) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (76542) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (76542) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (76552) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (76552) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (76562) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (76562) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (76562) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (76572) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (76572) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (76572) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (76582) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (76582) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (76592) wifi:enable tsf[0m
+[0;33mW (77142) ZIGBEE_COORDINATOR: ⚠️ Mesa3_L1 não respondeu (tentativa 1/2), reenviando...[0m
+[0;33mW (77142) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (77312) wifi:flush txq[0m
+[0;32mI (77312) wifi:stop sw txq[0m
+[0;32mI (77312) wifi:lmac stop hw txq[0m
+[0;33mW (77602) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (77602) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (77602) wifi:(agc)0x600a7128:0xd2045800, min.avgNF:0xce->0xd2(dB), RCalCount:0x45, min.RRssi:0x800(-128.00)[0m
+[0;33mW (77612) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (77612) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (77622) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (77622) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (77622) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (77632) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (77632) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (77642) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (77642) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (77642) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (77652) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (77652) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (77652) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (77662) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (77662) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (77672) wifi:enable tsf[0m
+[0;33mW (78222) ZIGBEE_COORDINATOR: ⚠️ Mesa3_L2 não respondeu (tentativa 1/2), reenviando...[0m
+[0;33mW (78222) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (78392) wifi:flush txq[0m
+[0;32mI (78392) wifi:stop sw txq[0m
+[0;32mI (78392) wifi:lmac stop hw txq[0m
+[0;33mW (78682) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (78682) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (78682) wifi:(agc)0x600a7128:0xd2045800, min.avgNF:0xce->0xd2(dB), RCalCount:0x45, min.RRssi:0x800(-128.00)[0m
+[0;33mW (78692) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (78692) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (78702) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (78702) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (78702) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (78712) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (78712) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (78722) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (78722) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (78722) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (78732) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (78732) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (78732) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (78742) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (78742) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (78752) wifi:enable tsf[0m
+[0;33mW (79302) ZIGBEE_COORDINATOR: ⚠️ Mesa4_L1 não respondeu (tentativa 1/2), reenviando...[0m
+[0;33mW (79302) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (79352) wifi:flush txq[0m
+[0;32mI (79352) wifi:stop sw txq[0m
+[0;32mI (79352) wifi:lmac stop hw txq[0m
+[0;31mE (79392) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (79392) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (79392) mqtt_client: Error transport connect[0m
+[0;31mE (79392) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (79652) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (79652) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (79652) wifi:(agc)0x600a7128:0xd21eea1c, min.avgNF:0xce->0xd2(dB), RCalCount:0x1ee, min.RRssi:0xa1c(-94.25)[0m
+[0;33mW (79662) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (79662) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (79672) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (79672) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (79672) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (79682) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (79682) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (79692) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (79692) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (79692) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (79702) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (79702) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (79702) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (79712) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (79712) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (79722) wifi:enable tsf[0m
+[0;32mI (79732) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (79732) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (79742) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (79752) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (79762) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (79762) wifi:(trc)phytype:CBW20-LGI, snr:42, maxRate:130, highestRateIdx:1[0m
+[0;33mW (79762) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (79772) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:42, ampduState:wait operational[0m
+[0;32mI (79782) wifi:ifidx:0, rssi:-54, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (79792) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (79802) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (79802) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-54[0m
+[0;32mI (79812) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (79812) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (79832) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (79932) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;33mW (80272) ZIGBEE_COORDINATOR: ⚠️ Tomada_1 não respondeu (tentativa 1/2), reenviando...[0m
+[0;32mI (80272) wifi:state: run -> init (0x0)[0m
+[0;32mI (80282) wifi:pm stop, total sleep time: 0 us / 449933 us[0m
+
+[0;32mI (80282) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (80312) wifi:flush txq[0m
+[0;32mI (80312) wifi:stop sw txq[0m
+[0;32mI (80312) wifi:lmac stop hw txq[0m
+[0;33mW (80602) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (80602) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (80602) wifi:(agc)0x600a7128:0xd21dda24, min.avgNF:0xce->0xd2(dB), RCalCount:0x1dd, min.RRssi:0xa24(-93.75)[0m
+[0;33mW (80612) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (80612) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (80622) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (80622) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (80622) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (80632) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (80632) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (80642) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (80642) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (80642) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (80652) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (80652) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (80652) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (80662) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (80662) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (80672) wifi:enable tsf[0m
+[0;31mE (82402) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (82402) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (82402) mqtt_client: Error transport connect[0m
+[0;31mE (82402) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (83182) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (83182) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (83192) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (83202) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (83212) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (83212) wifi:(trc)phytype:CBW20-LGI, snr:41, maxRate:130, highestRateIdx:1[0m
+[0;33mW (83212) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (83212) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:41, ampduState:wait operational[0m
+[0;32mI (83232) wifi:ifidx:0, rssi:-55, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (83242) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (83252) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (83252) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-55[0m
+[0;32mI (83262) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (83262) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (83282) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (83412) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;33mW (84252) ZIGBEE_COORDINATOR: ⚠️ Mesa1_L2 não respondeu (tentativa 2/2), reenviando...[0m
+[0;32mI (84252) wifi:state: run -> init (0x0)[0m
+[0;32mI (84262) wifi:pm stop, total sleep time: 0 us / 980714 us[0m
+
+[0;32mI (84262) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (84292) wifi:flush txq[0m
+[0;32mI (84292) wifi:stop sw txq[0m
+[0;32mI (84292) wifi:lmac stop hw txq[0m
+[0;33mW (84582) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (84582) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (84582) wifi:(agc)0x600a7128:0xd219fa18, min.avgNF:0xce->0xd2(dB), RCalCount:0x19e, min.RRssi:0xa18(-94.50)[0m
+[0;33mW (84592) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (84602) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (84602) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (84602) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (84612) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (84612) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (84612) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (84622) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (84622) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (84622) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (84632) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (84632) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (84632) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (84642) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (84652) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (84652) wifi:enable tsf[0m
+[0;32mI (84662) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (84662) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (84672) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (84682) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (84682) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (84682) wifi:(trc)phytype:CBW20-LGI, snr:41, maxRate:130, highestRateIdx:1[0m
+[0;33mW (84682) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (84692) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:41, ampduState:wait operational[0m
+[0;32mI (84702) wifi:ifidx:0, rssi:-55, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (84722) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (84732) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (84732) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-55[0m
+[0;32mI (84742) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (84742) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (84752) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (84842) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;33mW (85202) ZIGBEE_COORDINATOR: ⚠️ Mesa2_L2 não respondeu (tentativa 2/2), reenviando...[0m
+[0;32mI (85202) wifi:state: run -> init (0x0)[0m
+[0;32mI (85212) wifi:pm stop, total sleep time: 0 us / 452062 us[0m
+
+[0;32mI (85212) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (85242) wifi:flush txq[0m
+[0;32mI (85242) wifi:stop sw txq[0m
+[0;32mI (85242) wifi:lmac stop hw txq[0m
+[0;32mI (85332) ZIGBEE_COORDINATOR: ✅ Mesa3_L2 = ON[0m
+[0;31mE (85412) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (85412) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (85412) mqtt_client: Error transport connect[0m
+[0;31mE (85412) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (85532) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (85532) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (85532) wifi:(agc)0x600a7128:0xd2022a0a, min.avgNF:0xce->0xd2(dB), RCalCount:0x22, min.RRssi:0xa0a(-95.38)[0m
+[0;33mW (85542) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (85542) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (85552) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (85552) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (85552) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (85562) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (85562) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (85572) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (85572) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (85572) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (85582) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (85582) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (85582) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (85592) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (85592) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (85602) wifi:enable tsf[0m
+[0;33mW (86162) ZIGBEE_COORDINATOR: ⚠️ Mesa3_L1 não respondeu (tentativa 2/2), reenviando...[0m
+[0;33mW (86162) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (86332) wifi:flush txq[0m
+[0;32mI (86332) wifi:stop sw txq[0m
+[0;32mI (86332) wifi:lmac stop hw txq[0m
+[0;32mI (86412) ZIGBEE_COORDINATOR: ✅ Mesa3_L1 = ON[0m
+[0;33mW (86622) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (86622) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (86622) wifi:(agc)0x600a7128:0xd2022a0a, min.avgNF:0xce->0xd2(dB), RCalCount:0x22, min.RRssi:0xa0a(-95.38)[0m
+[0;33mW (86632) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (86632) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (86642) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (86642) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (86642) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (86652) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (86652) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (86662) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (86662) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (86662) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (86672) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (86672) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (86672) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (86682) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (86682) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (86692) wifi:enable tsf[0m
+[0;33mW (87252) ZIGBEE_COORDINATOR: ⚠️ Mesa4_L1 não respondeu (tentativa 2/2), reenviando...[0m
+[0;33mW (87252) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (87252) wifi:flush txq[0m
+[0;32mI (87252) wifi:stop sw txq[0m
+[0;32mI (87252) wifi:lmac stop hw txq[0m
+[0;33mW (87542) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (87542) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (87542) wifi:(agc)0x600a7128:0xd2198a1c, min.avgNF:0xce->0xd2(dB), RCalCount:0x198, min.RRssi:0xa1c(-94.25)[0m
+[0;33mW (87552) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (87552) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (87562) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (87562) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (87562) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (87572) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (87572) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (87582) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (87582) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (87582) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (87592) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (87592) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (87592) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (87602) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (87602) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (87612) wifi:enable tsf[0m
+[0;33mW (88162) ZIGBEE_COORDINATOR: ⚠️ Tomada_1 não respondeu (tentativa 2/2), reenviando...[0m
+[0;33mW (88162) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (88162) wifi:flush txq[0m
+[0;32mI (88162) wifi:stop sw txq[0m
+[0;32mI (88162) wifi:lmac stop hw txq[0m
+[0;31mE (88422) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (88422) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (88422) mqtt_client: Error transport connect[0m
+[0;31mE (88422) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (88452) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (88452) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (88452) wifi:(agc)0x600a7128:0xd202ea10, min.avgNF:0xce->0xd2(dB), RCalCount:0x2e, min.RRssi:0xa10(-95.00)[0m
+[0;33mW (88462) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (88462) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (88472) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (88472) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (88472) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (88482) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (88482) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (88492) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (88492) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (88492) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (88502) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (88502) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (88502) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (88512) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (88512) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (88522) wifi:enable tsf[0m
+[0;32mI (91032) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (91032) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (91042) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (91052) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (91052) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (91052) wifi:(trc)phytype:CBW20-LGI, snr:42, maxRate:130, highestRateIdx:1[0m
+[0;33mW (91052) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (91062) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:42, ampduState:wait operational[0m
+[0;32mI (91072) wifi:ifidx:0, rssi:-54, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (91082) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (91102) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (91102) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-54[0m
+[0;32mI (91112) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (91112) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (91122) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (91192) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;31mE (91432) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (91432) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (91432) mqtt_client: Error transport connect[0m
+[0;31mE (91432) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;31mE (92092) ZIGBEE_COORDINATOR: ❌ Mesa1_L2 sem resposta após 2 tentativas — status pode estar incorreto![0m
+[0;31mE (92092) ZIGBEE_COORDINATOR: ❌ Mesa2_L2 sem resposta após 2 tentativas — status pode estar incorreto![0m
+[0;31mE (92092) ZIGBEE_COORDINATOR: ❌ Mesa4_L1 sem resposta após 2 tentativas — status pode estar incorreto![0m
+[0;31mE (92112) ZIGBEE_COORDINATOR: ❌ Tomada_1 sem resposta após 2 tentativas — status pode estar incorreto![0m
+[0;33mW (92122) ZIGBEE_COORDINATOR: 🔒 Mesa1_L2 → OFF (sem confirmação)[0m
+[0;33mW (92122) ZIGBEE_COORDINATOR: 🔒 Mesa2_L2 → OFF (sem confirmação)[0m
+[0;32mI (92132) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (92142) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (92152) ZIGBEE_COORDINATOR: 🔒 Mesa4_L1 → OFF (sem confirmação)[0m
+[0;33mW (92152) ZIGBEE_COORDINATOR: 🔒 Tomada_1 → OFF (sem confirmação)[0m
+[0;32mI (92162) ZIGBEE_COORDINATOR: 📋 Reporting será configurado após MQTT conectar[0m
+[0;32mI (94172) ZIGBEE_COORDINATOR: ✅ Controle ativo![0m
+[0;32mI (94172) ZIGBEE_COORDINATOR: [0m
+[0;32mI (94172) ZIGBEE_COORDINATOR: ╔══════════════════════════════════════════════════════════════════════════════╗[0m
+[0;32mI (94192) ZIGBEE_COORDINATOR: ║                        STATUS DOS DISPOSITIVOS                              ║[0m
+[0;32mI (94202) ZIGBEE_COORDINATOR: ╠═══════════════╦══════════╦═══════╦════════╦══════════╦═════════╦═════════════╣[0m
+[0;32mI (94222) ZIGBEE_COORDINATOR: ║ Dispositivo   ║ Endereco ║ On/Off║ Brilho ║  Status  ║ Report  ║    Modo     ║[0m
+[0;32mI (94242) ZIGBEE_COORDINATOR: ╠═══════════════╬══════════╬═══════╬════════╬══════════╬═════════╬═════════════╣[0m
+[0;32mI (94262) ZIGBEE_COORDINATOR: ║ Mesa1_L1      ║  0x7996  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (94272) ZIGBEE_COORDINATOR: ║ Mesa1_L2      ║  0xceed  ║  OFF  ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (94282) ZIGBEE_COORDINATOR: ║ Mesa2_L1      ║  0x7e85  ║  ON   ║  254   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (94302) ZIGBEE_COORDINATOR: ║ Mesa2_L2      ║  0x306f  ║  OFF  ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (94312) ZIGBEE_COORDINATOR: ║ Mesa3_L1      ║  0x49a2  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (94322) ZIGBEE_COORDINATOR: ║ Mesa3_L2      ║  0x366f  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (94332) ZIGBEE_COORDINATOR: ║ Mesa4_L1      ║  0xfa2c  ║  OFF  ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (94342) ZIGBEE_COORDINATOR: ║ Mesa4_L2      ║  0x9e4c  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (94362) ZIGBEE_COORDINATOR: ╠═══════════════╬══════════╬═══════╬════════╬══════════╬═════════╬═════════════╣[0m
+[0;32mI (94382) ZIGBEE_COORDINATOR: ║ Tomada_1      ║  0xdba4  ║  OFF  ║   --   ║  FALHA   ║ FALHA   ║      --     ║[0m
+[0;32mI (94392) ZIGBEE_COORDINATOR: ╠═══════════════╩══════════╩═══════╩════════╩══════════╩═════════╩═════════════╣[0m
+[0;32mI (94422) ZIGBEE_COORDINATOR: ║   Lampadas: 8 total | Status: 5 OK 3 falha | Report: 0 OK 8 falha             ║[0m
+[0;32mI (94432) ZIGBEE_COORDINATOR: ║   Tomadas:  1 total | Status: 0 OK 1 falha | Report: 0 OK 1 falha             ║[0m
+[0;33mW (94442) ZIGBEE_COORDINATOR: ║   ATENCAO: Dispositivos com Status FALHA estao marcados como OFF!             ║[0m
+[0;33mW (94452) ZIGBEE_COORDINATOR: ║   ATENCAO: Report FALHA = sem notificacao automatica de mudanca!              ║[0m
+[0;32mI (94462) ZIGBEE_COORDINATOR: ╚══════════════════════════════════════════════════════════════════════════════╝[0m
+[0;32mI (94492) ZIGBEE_COORDINATOR: [0m
+[0;32mI (94492) ZIGBEE_COORDINATOR: ✅ Boot init concluído, MQTT modo habilitado[0m
+[0;32mI (94702) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (94942) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (94952) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (94962) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (94972) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (95502) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0x7996 ...[0m
+[0;32mI (95502) wifi:state: run -> init (0x0)[0m
+[0;32mI (95512) wifi:pm stop, total sleep time: 0 us / 4382583 us[0m
+
+[0;32mI (95512) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;31mE (95512) transport_base: poll_read select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;31mE (95522) mqtt_client: Poll read error: 119, aborting connection[0m
+[0;32mI (95552) wifi:flush txq[0m
+[0;32mI (95552) wifi:stop sw txq[0m
+[0;32mI (95552) wifi:lmac stop hw txq[0m
+[0;31mE (98532) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (98532) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (98532) mqtt_client: Error transport connect[0m
+[0;31mE (98532) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (100682) ESP_ZIGBEE_API_ZDO: ZDO binding request timeout![0m
+[0;33mW (100682) ZIGBEE_COORDINATOR: 📋 Bind On/Off: FALHOU (status=133)[0m
+[0;32mI (100972) ESP_ZIGBEE_API_ZDO: ZDO binding request timeout![0m
+[0;33mW (100972) ZIGBEE_COORDINATOR: 📋 Bind Level: FALHOU (status=133)[0m
+[0;31mE (100992) ZIGBEE_COORDINATOR: ❌ Bind falhou para 0x7996 (2 falha(s))[0m
+[0;33mW (100992) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (100992) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (101002) wifi:(agc)0x600a7128:0xd2043a1a, min.avgNF:0xce->0xd2(dB), RCalCount:0x43, min.RRssi:0xa1a(-94.38)[0m
+[0;33mW (101012) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (101012) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (101012) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (101022) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (101022) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (101032) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (101032) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (101032) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (101042) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (101042) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (101042) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (101052) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (101052) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (101062) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (101062) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (101072) wifi:enable tsf[0m
+[0;33mW (101222) ZIGBEE_COORDINATOR: ⚠️ Mesa1_L1 bind falhou[0m
+[0;33mW (101222) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (101222) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (101222) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (101232) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (101242) ZIGBEE_COORDINATOR: 🔌 Tomada_1 ON[0m
+[0;33mW (101242) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (101382) wifi:flush txq[0m
+[0;32mI (101382) wifi:stop sw txq[0m
+[0;32mI (101382) wifi:lmac stop hw txq[0m
+[0;32mI (101422) ZIGBEE_COORDINATOR: 📡 Zigbee: ON → 0xdba4[0m
+[0;31mE (101542) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (101542) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (101542) mqtt_client: Error transport connect[0m
+[0;31mE (101542) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (101722) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (101722) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (101722) wifi:(agc)0x600a7128:0xd21c4a0e, min.avgNF:0xce->0xd2(dB), RCalCount:0x1c4, min.RRssi:0xa0e(-95.12)[0m
+[0;33mW (101732) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (101732) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (101742) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (101742) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (101752) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (101752) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (101752) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (101762) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (101762) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (101762) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (101772) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (101772) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (101772) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (101782) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (101792) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (101792) wifi:enable tsf[0m
+[0;32mI (101802) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (101802) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (101812) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (101822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (101832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (101832) wifi:(trc)phytype:CBW20-LGI, snr:42, maxRate:130, highestRateIdx:1[0m
+[0;33mW (101832) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (101832) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:42, ampduState:wait operational[0m
+[0;32mI (101852) wifi:ifidx:0, rssi:-54, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (101862) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (101872) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (101882) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-54[0m
+[0;32mI (101882) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (101882) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (101902) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (102052) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (102842) ZIGBEE_COORDINATOR: [0m
+[0;32mI (102842) ZIGBEE_COORDINATOR: ╔══════════════════════════════════════════════════════════════════════════════╗[0m
+[0;32mI (102852) ZIGBEE_COORDINATOR: ║                        STATUS DOS DISPOSITIVOS                              ║[0m
+[0;32mI (102862) ZIGBEE_COORDINATOR: ╠═══════════════╦══════════╦═══════╦════════╦══════════╦═════════╦═════════════╣[0m
+[0;32mI (102892) ZIGBEE_COORDINATOR: ║ Dispositivo   ║ Endereco ║ On/Off║ Brilho ║  Status  ║ Report  ║    Modo     ║[0m
+[0;32mI (102902) ZIGBEE_COORDINATOR: ╠═══════════════╬══════════╬═══════╬════════╬══════════╬═════════╬══════�[0;32mI (102912) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (102932) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+�═���════╣[0m
+[0;32mI (102942) ZIGBEE_COORDINATOR: ║ Mesa1_L1      ║  0x7996  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (102952) ZIGBEE_COORDINATOR: ║ Mesa1_L2      ║  0xceed  ║  OFF  ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (102972) ZIGBEE_COORDINATOR: ║ Mesa2_L1      ║  0x7e85  ║  ON   ║  254   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (102982) ZIGBEE_COORDINATOR: ║ Mesa2_L2      ║  0x306f  ║  OFF  ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (102992) ZIGBEE_COORDINATOR: ║ Mesa3_L1      ║  0x49a2  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (103002) ZIGBEE_COORDINATOR: ║ Mesa3_L2      ║  0x366f  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (103012) ZIGBEE_COORDINATOR: ║ Mesa4_L1      ║  0xfa2c  ║  OFF  ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (103032) ZIGBEE_COORDINATOR: ║ Mesa4_L2      ║  0x9e4c  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (103042) ZIGBEE_COORDINATOR: ╠═══════════════╬══════════╬═══════╬════════╬══════════╬═════════╬═════════════╣[0m
+[0;32mI (103062) ZIGBEE_COORDINATOR: ║ Tomada_1      ║  0xdba4  ║  ON   ║   --   ║  FALHA   ║ FALHA   ║      --     ║[0m
+[0;32mI (103082) ZIGBEE_COORDINATOR: ╠═══════════════╩══════════╩═══════╩════════╩══════════╩═════════╩═════════════╣[0m
+[0;32mI (103102) ZIGBEE_COORDINATOR: ║   Lampadas: 8 total | Status: 5 OK 3 falha | Report: 0 OK 8 falha             ║[0m
+[0;32mI (103112) ZIGBEE_COORDINATOR: ║   Tomadas:  1 total | Status: 0 OK 1 falha | Report: 0 OK 1 falha             ║[0m
+[0;33mW (103122) ZIGBEE_COORDINATOR: ║   ATENCAO: Dispositivos com Status FALHA estao marcados como OFF!             ║[0m
+[0;33mW (103132) ZIGBEE_COORDINATOR: ║   ATENCAO: Report FALHA = sem notificacao automatica de mudanca!              ║[0m
+[0;32mI (103142) ZIGBEE_COORDINATOR: ╚══════════════════════════════════════════════════════════════════════════════╝[0m
+[0;32mI (103172) ZIGBEE_COORDINATOR: [0m
+[0;32mI (104172) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0xceed ...[0m
+[0;32mI (104172) wifi:state: run -> init (0x0)[0m
+[0;32mI (104182) wifi:pm stop, total sleep time: 0 us / 2280430 us[0m
+
+[0;32mI (104182) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (104212) wifi:flush txq[0m
+[0;32mI (104212) wifi:stop sw txq[0m
+[0;32mI (104212) wifi:lmac stop hw txq[0m
+[0;32mI (104302) ZIGBEE_COORDINATOR: 📋 Bind On/Off: OK[0m
+[0;31mE (104552) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (104552) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (104552) mqtt_client: Error transport connect[0m
+[0;31mE (104552) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (106442) ZIGBEE_COORDINATOR: 📋 REPORT: Mesa3_L2 Level 180 → 12[0m
+[0;31mE (107562) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (107562) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (107562) mqtt_client: Error transport connect[0m
+[0;31mE (107562) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (107802) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found[0m
+[0;33mW (107802) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found and can't remove[0m
+[0;33mW (108102) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found[0m
+[0;33mW (108102) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found and can't remove[0m
+[0;32mI (109652) ESP_ZIGBEE_API_ZDO: ZDO binding request timeout![0m
+[0;33mW (109652) ZIGBEE_COORDINATOR: 📋 Bind Level: FALHOU (status=133)[0m
+[0;31mE (109672) ZIGBEE_COORDINATOR: ❌ Bind falhou para 0xceed (1 falha(s))[0m
+[0;33mW (109672) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (109672) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (109682) wifi:(agc)0x600a7128:0xd212ba06, min.avgNF:0xce->0xd2(dB), RCalCount:0x12b, min.RRssi:0xa06(-95.62)[0m
+[0;33mW (109692) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (109692) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (109702) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (109702) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (109702) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (109712) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (109712) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (109712) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (109722) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (109722) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (109722) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (109732) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (109732) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (109742) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (109742) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (109752) wifi:enable tsf[0m
+[0;33mW (109902) ZIGBEE_COORDINATOR: ⚠️ Mesa1_L2 bind falhou[0m
+[0;33mW (109902) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (109902) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (109902) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (109912) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;31mE (110572) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (110572) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (110572) mqtt_client: Error transport connect[0m
+[0;31mE (110572) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (110912) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0x7e85 ...[0m
+[0;33mW (110912) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (110912) wifi:flush txq[0m
+[0;32mI (110912) wifi:stop sw txq[0m
+[0;32mI (110912) wifi:lmac stop hw txq[0m
+[0;32mI (110992) ZIGBEE_COORDINATOR: 📋 Bind On/Off: OK[0m
+[0;32mI (111312) ZIGBEE_COORDINATOR: 📋 Bind Level: OK[0m
+[0;32mI (111702) ZIGBEE_COORDINATOR: 📋 Heartbeat: Mesa2_L1 = ON[0m
+[0;33mW (112352) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (112352) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (112352) wifi:(agc)0x600a7128:0xd2013a08, min.avgNF:0xce->0xd2(dB), RCalCount:0x13, min.RRssi:0xa08(-95.50)[0m
+[0;33mW (112362) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (112362) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (112372) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (112372) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (112382) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (112382) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (112382) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (112392) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (112392) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (112392) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (112402) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (112402) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (112402) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (112412) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (112422) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (112422) wifi:enable tsf[0m
+[0;32mI (112572) ZIGBEE_COORDINATOR: ✅ Reporting configurado para 0x7e85[0m
+[0;32mI (112572) ZIGBEE_COORDINATOR: ✅ Mesa2_L1 reporting OK[0m
+[0;33mW (112572) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (112572) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (112582) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (112592) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;31mE (113582) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (113582) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (113582) mqtt_client: Error transport connect[0m
+[0;31mE (113582) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (113592) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0x306f ...[0m
+[0;33mW (113602) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (113802) wifi:flush txq[0m
+[0;32mI (113802) wifi:stop sw txq[0m
+[0;32mI (113802) wifi:lmac stop hw txq[0m
+[0;33mW (113872) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found[0m
+[0;33mW (113872) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found and can't remove[0m
+[0;32mI (114132) ZIGBEE_COORDINATOR: 📋 Bind On/Off: OK[0m
+[0;32mI (114192) ZIGBEE_COORDINATOR: 📋 Bind Level: OK[0m
+[0;33mW (114572) ZIGBEE_COORDINATOR: 📋 REPORT: Mesa2_L2 → ON (era OFF)[0m
+[0;32mI (114572) ZIGBEE_COORDINATOR: [0m
+[0;32mI (114572) ZIGBEE_COORDINATOR: ╔══════════════════════════════════════════════════════════════════════════════╗[0m
+[0;32mI (114592) ZIGBEE_COORDINATOR: ║                        STATUS DOS DISPOSITIVOS                              ║[0m
+[0;32mI (114602) ZIGBEE_COORDINATOR: ╠═══════════════╦══════════╦═══════╦════════╦══════════╦═════════╦═════════════╣[0m
+[0;32mI (114632) ZIGBEE_COORDINATOR: ║ Dispositivo   ║ Endereco ║ On/Off║ Brilho ║  Status  ║ Report  ║    Modo     ║[0m
+[0;32mI (114642) ZIGBEE_COORDINATOR: ╠═══════════════╬══════════╬═══════╬════════╬══════════╬═════════╬═════════════╣[0m
+[0;32mI (114662) ZIGBEE_COORDINATOR: ║ Mesa1_L1      ║  0x7996  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (114682) ZIGBEE_COORDINATOR: ║ Mesa1_L2      ║  0xceed  ║  OFF  ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (114692) ZIGBEE_COORDINATOR: ║ Mesa2_L1      ║  0x7e85  ║  ON   ║  254   ║    OK    ║   OK    ║ Personaliz. ║[0m
+[0;32mI (114702) ZIGBEE_COORDINATOR: ║ Mesa2_L2      ║  0x306f  ║  ON   ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (114712) ZIGBEE_COORDINATOR: ║ Mesa3_L1      ║  0x49a2  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (114722) ZIGBEE_COORDINATOR: ║ Mesa3_L2      ║  0x366f  ║  ON   ║   12   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (114742) ZIGBEE_COORDINATOR: ║ Mesa4_L1      ║  0xfa2c  ║  OFF  ║  180   ║  FALHA   ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (114752) ZIGBEE_COORDINATOR: ║ Mesa4_L2      ║  0x9e4c  ║  ON   ║  180   ║    OK    ║ FALHA   ║ Personaliz. ║[0m
+[0;32mI (114762) ZIGBEE_COORDINATOR: ╠═══════════════╬══════════╬═══════╬════════╬══════════╬═════════╬═════════════╣[0m
+[0;32mI (114792) ZIGBEE_COORDINATOR: ║ Tomada_1      ║  0xdba4  ║  ON   ║   --   ║  FALHA   ║ FALHA   ║      --     ║[0m
+[0;32mI (114802) ZIGBEE_COORDINATOR: ╠═══════════════╩══════════╩═══════╩════════╩══════════╩═════════╩═════════════╣[0m
+[0;32mI (114822) ZIGBEE_COORDINATOR: ║   Lampadas: 8 total | Status: 5 OK 3 falha | Report: 1 OK 7 falha             ║[0m
+[0;32mI (114832) ZIGBEE_COORDINATOR: ║   Tomadas:  1 total | Status: 0 OK 1 falha | Report: 0 OK 1 falha             ║[0m
+[0;33mW (114842) ZIGBEE_COORDINATOR: ║   ATENCAO: Dispositivos com Status FALHA estao marcados como OFF!             ║[0m
+[0;33mW (114862) ZIGBEE_COORDINATOR: ║   ATENCAO: Report FALHA = sem notificacao automatica de mudanca!              ║[0m
+[0;32mI (114872) ZIGBEE_COORDINATOR: ╚══════════════════════════════════════════════════════════════════════════════╝[0m
+[0;32mI (114892) ZIGBEE_COORDINATOR: [0m
+[0;33mW (115072) ZIGBEE_COORDINATOR: 📋 REPORT: Mesa2_L2 Level 180 → 254[0m
+[0;33mW (115242) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (115242) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (115242) wifi:(agc)0x600a7128:0xd20b8a1c, min.avgNF:0xce->0xd2(dB), RCalCount:0xb8, min.RRssi:0xa1c(-94.25)[0m
+[0;33mW (115252) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (115252) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (115262) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (115262) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (115272) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (115272) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (115272) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (115282) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (115282) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (115282) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (115292) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (115292) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (115292) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (115302) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (115312) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (115312) wifi:enable tsf[0m
+[0;32mI (115322) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (115322) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (115332) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (115342) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (115342) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (115342) wifi:(trc)phytype:CBW20-LGI, snr:45, maxRate:130, highestRateIdx:1[0m
+[0;33mW (115352) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (115352) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:45, ampduState:wait operational[0m
+[0;32mI (115372) wifi:ifidx:0, rssi:-51, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (115382) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (115392) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (115392) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-51[0m
+[0;32mI (115402) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (115402) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (115422) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (115472) ZIGBEE_COORDINATOR: ✅ Reporting configurado para 0x306f[0m
+[0;32mI (115472) ZIGBEE_COORDINATOR: ✅ Mesa2_L2 reporting OK[0m
+[0;33mW (115472) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (115472) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (115482) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (115492) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (115562) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (116432) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (116432) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;32mI (116492) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0x49a2 ...[0m
+[0;32mI (116492) wifi:state: run -> init (0x0)[0m
+[0;32mI (116502) wifi:pm stop, total sleep time: 0 us / 1080629 us[0m
+
+[0;32mI (116502) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (116542) wifi:flush txq[0m
+[0;32mI (116542) wifi:stop sw txq[0m
+[0;32mI (116542) wifi:lmac stop hw txq[0m
+[0;31mE (116592) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (116592) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (116592) mqtt_client: Error transport connect[0m
+[0;31mE (116592) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (116632) ZIGBEE_COORDINATOR: 📋 Bind On/Off: OK[0m
+[0;31mE (119602) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (119602) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (119602) mqtt_client: Error transport connect[0m
+[0;31mE (119602) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (121972) ESP_ZIGBEE_API_ZDO: ZDO binding request timeout![0m
+[0;33mW (121972) ZIGBEE_COORDINATOR: 📋 Bind Level: FALHOU (status=133)[0m
+[0;31mE (121982) ZIGBEE_COORDINATOR: ❌ Bind falhou para 0x49a2 (1 falha(s))[0m
+[0;33mW (121982) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (121982) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (121992) wifi:(agc)0x600a7128:0xd2163a12, min.avgNF:0xce->0xd2(dB), RCalCount:0x163, min.RRssi:0xa12(-94.88)[0m
+[0;33mW (122002) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (122002) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (122012) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (122012) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (122022) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (122022) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (122022) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (122032) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (122032) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (122032) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (122042) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (122042) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (122042) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (122052) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (122062) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (122062) wifi:enable tsf[0m
+[0;33mW (122212) ZIGBEE_COORDINATOR: ⚠️ Mesa3_L1 bind falhou[0m
+[0;33mW (122212) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (122212) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (122212) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (122222) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;31mE (122612) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (122612) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (122612) mqtt_client: Error transport connect[0m
+[0;31mE (122612) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (123222) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0x366f ...[0m
+[0;33mW (123222) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (123222) wifi:flush txq[0m
+[0;32mI (123222) wifi:stop sw txq[0m
+[0;32mI (123222) wifi:lmac stop hw txq[0m
+[0;32mI (123302) ZIGBEE_COORDINATOR: 📋 Bind On/Off: OK[0m
+[0;31mE (125622) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (125622) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (125622) mqtt_client: Error transport connect[0m
+[0;31mE (125622) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (126132) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found[0m
+[0;33mW (126132) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found and can't remove[0m
+[0;31mE (128632) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (128632) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (128632) mqtt_client: Error transport connect[0m
+[0;31mE (128632) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;31mE (128862) ZIGBEE_COORDINATOR: ❌ Bind timeout para 0x366f (1 pendente(s))[0m
+[0;33mW (128862) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (128862) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (128872) wifi:(agc)0x600a7128:0xd21c7a14, min.avgNF:0xce->0xd2(dB), RCalCount:0x1c7, min.RRssi:0xa14(-94.75)[0m
+[0;33mW (128882) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (128882) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (128892) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (128892) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (128892) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (128902) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (128902) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (128902) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (128912) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (128912) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (128912) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (128922) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (128922) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (128932) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (128932) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (128942) wifi:enable tsf[0m
+[0;33mW (129092) ZIGBEE_COORDINATOR: ⚠️ Mesa3_L2 bind falhou[0m
+[0;33mW (129092) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (129092) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (129092) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (129102) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (130102) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0xfa2c ...[0m
+[0;33mW (130102) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (130102) wifi:flush txq[0m
+[0;32mI (130102) wifi:stop sw txq[0m
+[0;32mI (130102) wifi:lmac stop hw txq[0m
+[0;32mI (130192) ZIGBEE_COORDINATOR: 📋 Bind On/Off: OK[0m
+[0;31mE (131642) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (131642) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (131642) mqtt_client: Error transport connect[0m
+[0;31mE (131642) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (132812) ZIGBEE_COORDINATOR: 📋 Bind Level: OK[0m
+[0;33mW (133652) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (133652) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (133652) wifi:(agc)0x600a7128:0xd2113a1c, min.avgNF:0xce->0xd2(dB), RCalCount:0x113, min.RRssi:0xa1c(-94.25)[0m
+[0;33mW (133662) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (133662) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (133672) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (133672) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (133682) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (133682) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (133682) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (133692) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (133692) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (133692) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (133702) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (133702) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (133702) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (133712) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (133722) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (133722) wifi:enable tsf[0m
+[0;32mI (133872) ZIGBEE_COORDINATOR: ✅ Reporting configurado para 0xfa2c[0m
+[0;32mI (133872) ZIGBEE_COORDINATOR: ✅ Mesa4_L1 reporting OK[0m
+[0;33mW (133872) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (133882) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (133882) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (133892) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;31mE (134652) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (134652) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (134652) mqtt_client: Error transport connect[0m
+[0;31mE (134652) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (134892) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0x9e4c ...[0m
+[0;33mW (134892) wifi:(itwt)itwt_stop_process![0m
+[0;32mI (134892) wifi:flush txq[0m
+[0;32mI (134892) wifi:stop sw txq[0m
+[0;32mI (134892) wifi:lmac stop hw txq[0m
+[0;32mI (135222) ZIGBEE_COORDINATOR: 📋 Bind On/Off: OK[0m
+[0;32mI (135282) ZIGBEE_COORDINATOR: 📋 Bind Level: OK[0m
+[0;33mW (136332) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (136332) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (136332) wifi:(agc)0x600a7128:0xd204aa0e, min.avgNF:0xce->0xd2(dB), RCalCount:0x4a, min.RRssi:0xa0e(-95.12)[0m
+[0;33mW (136342) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (136342) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (136352) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (136352) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (136362) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (136362) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (136362) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (136372) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (136372) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (136372) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (136382) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (136382) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (136382) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (136392) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (136402) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (136402) wifi:enable tsf[0m
+[0;32mI (136412) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (136412) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (136422) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (136432) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (136432) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (136432) wifi:(trc)phytype:CBW20-LGI, snr:43, maxRate:130, highestRateIdx:1[0m
+[0;33mW (136442) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (136442) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:43, ampduState:wait operational[0m
+[0;32mI (136462) wifi:ifidx:0, rssi:-53, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (136472) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (136482) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (136492) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-53[0m
+[0;32mI (136492) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (136492) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (136512) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (136562) ZIGBEE_COORDINATOR: ✅ Reporting configurado para 0x9e4c[0m
+[0;32mI (136562) ZIGBEE_COORDINATOR: ✅ Mesa4_L2 reporting OK[0m
+[0;33mW (136562) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (136562) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (136572) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (136582) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (136662) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (137522) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (137522) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;32mI (137582) ZIGBEE_COORDINATOR: 📋 Configurando reporting para 0xdba4 ...[0m
+[0;32mI (137582) wifi:state: run -> init (0x0)[0m
+[0;32mI (137592) wifi:pm stop, total sleep time: 0 us / 1080246 us[0m
+
+[0;32mI (137592) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (137632) wifi:flush txq[0m
+[0;32mI (137632) wifi:stop sw txq[0m
+[0;32mI (137632) wifi:lmac stop hw txq[0m
+[0;31mE (137662) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (137662) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (137662) mqtt_client: Error transport connect[0m
+[0;31mE (137662) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;31mE (140672) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (140672) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (140672) mqtt_client: Error transport connect[0m
+[0;31mE (140672) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;33mW (142602) ZIGBEE_COORDINATOR: 📋 Bind Level: FALHOU (status=133)[0m
+[0;31mE (142682) ZIGBEE_COORDINATOR: ❌ Bind falhou para 0xdba4 (1 falha(s))[0m
+[0;33mW (142682) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (142682) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (142692) wifi:(agc)0x600a7128:0xd20e5a02, min.avgNF:0xce->0xd2(dB), RCalCount:0xe5, min.RRssi:0xa02(-95.88)[0m
+[0;33mW (142702) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (142702) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (142702) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (142712) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (142712) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (142722) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (142722) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (142722) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (142732) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (142732) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (142732) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (142742) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (142742) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (142752) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (142752) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (142762) wifi:enable tsf[0m
+[0;32mI (142762) ESP_ZIGBEE_API_ZDO: ZDO binding request timeout![0m
+[0;33mW (142772) ZIGBEE_COORDINATOR: 📋 Bind On/Off: FALHOU (status=133)[0m
+[0;32mI (142862) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (142862) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (142862) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (142882) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (142882) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (142882) wifi:(trc)phytype:CBW20-LGI, snr:41, maxRate:130, highestRateIdx:1[0m
+[0;33mW (142882) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (142892) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:41, ampduState:wait operational[0m
+[0;32mI (142902) wifi:ifidx:0, rssi:-55, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (142912) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;33mW (142932) ZIGBEE_COORDINATOR: ⚠️ Tomada_1 bind falhou[0m
+[0;33mW (142932) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;32mI (142932) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (142942) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-55[0m
+[0;32mI (142952) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (142952) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (142972) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;33mW (142982) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (142982) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (142992) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (143012) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;31mE (143682) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (143682) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (143682) mqtt_client: Error transport connect[0m
+[0;31mE (143682) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (143972) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (143972) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (143992) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (143992) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (143992) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (143992) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (145002) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (145002) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (145002) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (145002) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (146012) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (146012) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (146012) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (146012) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (146932) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;33mW (147022) ZIGBEE_COORDINATOR: ⚠ Lux M1 desatualizado[0m
+[0;33mW (147022) ZIGBEE_COORDINATOR: ⚠ Lux M2 desatualizado[0m
+[0;33mW (147022) ZIGBEE_COORDINATOR: ⚠ Lux M3 desatualizado[0m
+[0;33mW (147022) ZIGBEE_COORDINATOR: ⚠ Lux M4 desatualizado[0m
+[0;32mI (147192) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (147202) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (147212) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (147222) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (166322) ZIGBEE_COORDINATOR: 🎨 Mesa1 RGB: (186,246,46) → XY=(23422,37476)[0m
+[0;32mI (166322) wifi:state: run -> init (0x0)[0m
+[0;32mI (166332) wifi:pm stop, total sleep time: 0 us / 23360867 us[0m
+
+[0;32mI (166332) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (166372) wifi:flush txq[0m
+[0;32mI (166372) wifi:stop sw txq[0m
+[0;32mI (166372) wifi:lmac stop hw txq[0m
+[0;33mW (167012) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (167012) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (167012) wifi:(agc)0x600a7128:0xd21a5a22, min.avgNF:0xce->0xd2(dB), RCalCount:0x1a5, min.RRssi:0xa22(-93.88)[0m
+[0;33mW (167022) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (167022) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (167032) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (167032) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (167042) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (167042) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (167042) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (167052) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (167052) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (167052) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (167062) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (167062) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (167062) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (167072) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (167082) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (167082) wifi:enable tsf[0m
+[0;32mI (167092) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (167092) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (167102) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (167112) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (167112) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (167112) wifi:(trc)phytype:CBW20-LGI, snr:39, maxRate:130, highestRateIdx:1[0m
+[0;33mW (167122) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (167122) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:39, ampduState:wait operational[0m
+[0;32mI (167142) wifi:ifidx:0, rssi:-57, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (167152) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (167162) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (167162) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-57[0m
+[0;32mI (167172) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (167172) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (167192) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (167192) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;31mE (167272) transport_base: poll_write select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;33mW (167272) transport_base: Poll timeout or error, errno=Connection already in progress, fd=54, timeout_ms=2000[0m
+[0;31mE (167282) mqtt_client: Writing failed: errno=119[0m
+[0;31mE (167292) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;31mE (167292) mqtt_client: Error sending ping[0m
+[0;31mE (167302) mqtt_client: Can't send ping, disconnected[0m
+[0;33mW (168092) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (168092) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (168092) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (168092) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (168202) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (168202) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (169102) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (169102) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (169102) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (169102) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (170112) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (170112) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (170112) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (170112) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (170332) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (170352) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (170352) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (170362) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (170372) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;33mW (171122) ZIGBEE_COORDINATOR: ⚠ Lux M3 desatualizado[0m
+[0;33mW (171122) ZIGBEE_COORDINATOR: ⚠ Lux M4 desatualizado[0m
+[0;32mI (186432) ZIGBEE_COORDINATOR: 🎨 Mesa2 RGB: (185,36,201) → XY=(23423,9898)[0m
+[0;32mI (186432) wifi:state: run -> init (0x0)[0m
+[0;32mI (186442) wifi:pm stop, total sleep time: 0 us / 19250717 us[0m
+
+[0;32mI (186442) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (186482) wifi:flush txq[0m
+[0;32mI (186482) wifi:stop sw txq[0m
+[0;32mI (186482) wifi:lmac stop hw txq[0m
+[0;33mW (187122) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (187122) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (187122) wifi:(agc)0x600a7128:0xd2160a34, min.avgNF:0xce->0xd2(dB), RCalCount:0x160, min.RRssi:0xa34(-92.75)[0m
+[0;33mW (187132) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (187132) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (187142) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (187142) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (187152) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (187152) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (187152) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (187162) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (187162) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (187162) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (187172) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (187172) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (187172) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (187182) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (187192) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (187192) wifi:enable tsf[0m
+[0;31mE (187352) transport_base: poll_read select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;31mE (187352) mqtt_client: Poll read error: 119, aborting connection[0m
+[0;33mW (188192) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (188192) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (188192) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (188192) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (189202) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (189202) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (189202) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (189202) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (189702) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (189702) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (189712) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (189722) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (189722) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (189722) wifi:(trc)phytype:CBW20-LGI, snr:39, maxRate:130, highestRateIdx:1[0m
+[0;33mW (189722) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (189732) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:39, ampduState:wait operational[0m
+[0;32mI (189752) wifi:ifidx:0, rssi:-57, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (189762) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (189772) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (189772) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-57[0m
+[0;32mI (189782) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (189782) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (189792) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (189912) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;33mW (190212) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (190212) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (190212) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (190212) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;31mE (190352) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (190352) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (190352) mqtt_client: Error transport connect[0m
+[0;31mE (190352) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (190802) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (190802) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (191222) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (191222) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (191222) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (191222) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (192232) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (192232) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (192232) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (192232) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (193242) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (193242) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (193242) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (193242) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (193382) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (193392) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (193402) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (193412) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (193422) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;33mW (194252) ZIGBEE_COORDINATOR: ⚠ Lux M1 desatualizado[0m
+[0;33mW (194252) ZIGBEE_COORDINATOR: ⚠ Lux M2 desatualizado[0m
+[0;33mW (202972) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found[0m
+[0;33mW (202972) ESP_ZIGBEE_API_ZDO: The tsn of callback is not found and can't remove[0m
+[0;32mI (206882) ZIGBEE_COORDINATOR: 🎨 Mesa1 RGB: (186,61,46) → XY=(40997,20854)[0m
+[0;32mI (206882) wifi:state: run -> init (0x0)[0m
+[0;32mI (206892) wifi:pm stop, total sleep time: 0 us / 17091063 us[0m
+
+[0;32mI (206892) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (206932) wifi:flush txq[0m
+[0;32mI (206932) wifi:stop sw txq[0m
+[0;32mI (206932) wifi:lmac stop hw txq[0m
+[0;33mW (207572) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (207572) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (207572) wifi:(agc)0x600a7128:0xd21e0a28, min.avgNF:0xce->0xd2(dB), RCalCount:0x1e0, min.RRssi:0xa28(-93.50)[0m
+[0;33mW (207582) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (207582) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (207592) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (207592) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (207602) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (207602) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (207602) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (207612) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (207612) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (207612) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (207622) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (207622) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (207622) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (207632) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (207642) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (207642) wifi:enable tsf[0m
+[0;31mE (207802) transport_base: poll_read select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;31mE (207802) mqtt_client: Poll read error: 119, aborting connection[0m
+[0;33mW (208252) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (208252) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (208252) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (208252) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (209262) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (209262) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (209262) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (209262) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (210152) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (210152) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (210162) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (210172) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (210172) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (210172) wifi:(trc)phytype:CBW20-LGI, snr:39, maxRate:130, highestRateIdx:1[0m
+[0;33mW (210172) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (210182) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:39, ampduState:wait operational[0m
+[0;32mI (210192) wifi:ifidx:0, rssi:-57, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (210212) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (210222) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (210222) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-57[0m
+[0;32mI (210232) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (210232) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (210242) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;33mW (210272) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (210272) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (210272) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (210272) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (210392) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;31mE (210802) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (210802) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (210802) mqtt_client: Error transport connect[0m
+[0;31mE (210802) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;32mI (211252) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (211252) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (211282) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (211282) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (211282) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (211282) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (212292) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (212292) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (212292) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (212292) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (213302) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (213302) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (213302) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (213302) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (213842) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (213852) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (213862) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (213872) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (213882) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;33mW (214312) ZIGBEE_COORDINATOR: ⚠ Lux M1 desatualizado[0m
+[0;33mW (214312) ZIGBEE_COORDINATOR: ⚠ Lux M2 desatualizado[0m
+[0;33mW (214312) ZIGBEE_COORDINATOR: ⚠ Lux M3 desatualizado[0m
+[0;33mW (214312) ZIGBEE_COORDINATOR: ⚠ Lux M4 desatualizado[0m
+[0;32mI (224402) ZIGBEE_COORDINATOR: 🎨 Mesa3 RGB: (137,42,46) → XY=(39283,19794)[0m
+[0;32mI (224402) wifi:state: run -> init (0x0)[0m
+[0;32mI (224422) wifi:pm stop, total sleep time: 0 us / 14171619 us[0m
+
+[0;32mI (224422) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (224452) wifi:flush txq[0m
+[0;32mI (224452) wifi:stop sw txq[0m
+[0;32mI (224452) wifi:lmac stop hw txq[0m
+[0;33mW (225092) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (225092) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (225092) wifi:(agc)0x600a7128:0xd21dfaa2, min.avgNF:0xce->0xd2(dB), RCalCount:0x1df, min.RRssi:0xaa2(-85.88)[0m
+[0;33mW (225102) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (225102) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (225112) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (225112) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (225122) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (225122) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (225122) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (225132) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (225132) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (225132) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (225142) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (225142) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (225142) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (225152) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (225162) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (225162) wifi:enable tsf[0m
+[0;32mI (225202) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (225202) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (225212) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (225222) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (225222) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (225222) wifi:(trc)phytype:CBW20-LGI, snr:40, maxRate:130, highestRateIdx:1[0m
+[0;33mW (225232) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (225232) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:40, ampduState:wait operational[0m
+[0;32mI (225252) wifi:ifidx:0, rssi:-56, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (225262) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (225272) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (225272) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-56[0m
+[0;32mI (225282) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (225282) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (225302) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;31mE (225322) transport_base: poll_read select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;31mE (225322) mqtt_client: Poll read error: 119, aborting connection[0m
+[0;33mW (225322) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (225332) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (225342) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (225342) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (225342) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (226312) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (226312) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (226362) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (226362) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (226362) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (226362) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (227372) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (227372) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (227372) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (227372) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (228342) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;33mW (228382) ZIGBEE_COORDINATOR: ⚠ Lux M1 desatualizado[0m
+[0;33mW (228382) ZIGBEE_COORDINATOR: ⚠ Lux M2 desatualizado[0m
+[0;33mW (228382) ZIGBEE_COORDINATOR: ⚠ Lux M3 desatualizado[0m
+[0;33mW (228382) ZIGBEE_COORDINATOR: ⚠ Lux M4 desatualizado[0m
+[0;32mI (228582) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (228582) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (228592) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (228602) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (238412) ZIGBEE_COORDINATOR: 🎨 Mesa3 RGB: (137,42,201) → XY=(18120,7835)[0m
+[0;32mI (238412) wifi:state: run -> init (0x0)[0m
+[0;32mI (238422) wifi:pm stop, total sleep time: 0 us / 13120309 us[0m
+
+[0;32mI (238422) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (238462) wifi:flush txq[0m
+[0;32mI (238462) wifi:stop sw txq[0m
+[0;32mI (238462) wifi:lmac stop hw txq[0m
+[0;33mW (239102) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (239102) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (239102) wifi:(agc)0x600a7128:0xd200ca14, min.avgNF:0xce->0xd2(dB), RCalCount:0xc, min.RRssi:0xa14(-94.75)[0m
+[0;33mW (239112) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (239112) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (239122) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (239122) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (239132) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (239132) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (239132) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (239142) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (239142) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (239142) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (239152) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (239152) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (239152) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (239162) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (239172) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (239172) wifi:enable tsf[0m
+[0;32mI (239182) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (239182) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (239192) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (239202) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (239202) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (239202) wifi:(trc)phytype:CBW20-LGI, snr:41, maxRate:130, highestRateIdx:1[0m
+[0;33mW (239212) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (239212) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:41, ampduState:wait operational[0m
+[0;32mI (239232) wifi:ifidx:0, rssi:-55, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (239242) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (239252) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (239252) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-55[0m
+[0;32mI (239262) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (239262) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (239282) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (239282) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;31mE (239332) transport_base: poll_write select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;33mW (239332) transport_base: Poll timeout or error, errno=Connection already in progress, fd=54, timeout_ms=2000[0m
+[0;31mE (239342) mqtt_client: Writing failed: errno=119[0m
+[0;31mE (239342) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;31mE (239352) mqtt_client: Error sending ping[0m
+[0;31mE (239352) mqtt_client: Can't send ping, disconnected[0m
+[0;33mW (239392) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (239392) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (239392) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (239392) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (240292) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (240292) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (240402) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (240402) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (240402) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (240402) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (241412) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (241412) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (241412) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (241412) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (242392) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (242402) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (242412) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (242412) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (242422) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;33mW (242442) ZIGBEE_COORDINATOR: ⚠ Lux M3 desatualizado[0m
+[0;33mW (242442) ZIGBEE_COORDINATOR: ⚠ Lux M4 desatualizado[0m
+[0;32mI (252412) ZIGBEE_COORDINATOR: 🎨 Mesa4 RGB: (176,65,207) → XY=(21628,10241)[0m
+[0;32mI (252412) wifi:state: run -> init (0x0)[0m
+[0;32mI (252422) wifi:pm stop, total sleep time: 0 us / 13140147 us[0m
+
+[0;32mI (252422) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (252462) wifi:flush txq[0m
+[0;32mI (252462) wifi:stop sw txq[0m
+[0;32mI (252462) wifi:lmac stop hw txq[0m
+[0;33mW (253102) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (253102) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (253102) wifi:(agc)0x600a7128:0xd2162a1a, min.avgNF:0xce->0xd2(dB), RCalCount:0x162, min.RRssi:0xa1a(-94.38)[0m
+[0;33mW (253112) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (253112) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (253122) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (253122) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (253132) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (253132) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (253132) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (253142) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (253142) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (253142) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (253152) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (253152) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (253152) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (253162) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (253172) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (253172) wifi:enable tsf[0m
+[0;32mI (253182) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (253182) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (253192) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (253202) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (253202) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (253202) wifi:(trc)phytype:CBW20-LGI, snr:41, maxRate:130, highestRateIdx:1[0m
+[0;33mW (253212) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (253212) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:41, ampduState:wait operational[0m
+[0;32mI (253232) wifi:ifidx:0, rssi:-55, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (253242) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (253252) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (253252) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-55[0m
+[0;32mI (253262) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (253262) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (253282) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;31mE (253332) transport_base: poll_write select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;33mW (253332) transport_base: Poll timeout or error, errno=Connection already in progress, fd=54, timeout_ms=2000[0m
+[0;31mE (253342) mqtt_client: Writing failed: errno=119[0m
+[0;31mE (253342) ZIGBEE_COORDINATOR: ❌ MQTT erro: 1[0m
+[0;31mE (253352) mqtt_client: Error sending ping[0m
+[0;31mE (253352) mqtt_client: Can't send ping, disconnected[0m
+[0;32mI (253402) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;33mW (253442) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (253442) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (253442) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (253442) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (254292) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (254292) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (254452) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (254452) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (254452) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (254452) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (255462) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (255462) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (255462) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (255462) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (256472) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (256472) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (256472) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (256472) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (256512) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (256612) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (256622) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (256632) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (256642) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;33mW (257482) ZIGBEE_COORDINATOR: ⚠ Lux M1 desatualizado[0m
+[0;33mW (257482) ZIGBEE_COORDINATOR: ⚠ Lux M2 desatualizado[0m
+[0;32mI (264952) ZIGBEE_COORDINATOR: 🎨 Mesa4 RGB: (43,65,207) → XY=(10059,5775)[0m
+[0;32mI (264952) wifi:state: run -> init (0x0)[0m
+[0;32mI (264962) wifi:pm stop, total sleep time: 0 us / 11680612 us[0m
+
+[0;32mI (264962) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (265002) wifi:flush txq[0m
+[0;32mI (265002) wifi:stop sw txq[0m
+[0;32mI (265002) wifi:lmac stop hw txq[0m
+[0;33mW (265642) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (265642) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (265642) wifi:(agc)0x600a7128:0xd2062a08, min.avgNF:0xce->0xd2(dB), RCalCount:0x62, min.RRssi:0xa08(-95.50)[0m
+[0;33mW (265652) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (265652) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (265662) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (265662) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (265672) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (265672) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (265672) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (265682) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (265682) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (265682) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (265692) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (265692) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (265692) wifi:11ax coex: WDEVAX_PTI0(0x000a00a0), WDEVAX_PTI1(0x0000e2bc).[0m
+
+[0;33mW (265702) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (265712) wifi:mode : sta (58:8c:81:37:b9:8c)[0m
+[0;32mI (265712) wifi:enable tsf[0m
+[0;32mI (265722) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (265722) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (265732) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (265742) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (265742) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (265742) wifi:(trc)phytype:CBW20-LGI, snr:37, maxRate:130, highestRateIdx:1[0m
+[0;33mW (265752) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (265752) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:37, ampduState:wait operational[0m
+[0;32mI (265772) wifi:ifidx:0, rssi:-59, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (265782) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;32mI (265792) wifi:connected with PROJETO, aid = 3, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (265792) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-59[0m
+[0;32mI (265802) wifi:pm start, type: 0, twt_start:0[0m
+
+[0;32mI (265802) wifi:pm start, type:0, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (265822) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;31mE (265872) transport_base: poll_read select error 113, errno = Software caused connection abort, fd = 54[0m
+[0;31mE (265872) mqtt_client: Poll read error: 119, aborting connection[0m
+[0;32mI (265892) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;33mW (266482) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (266482) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (266482) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (266482) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (266832) esp_netif_handlers: sta ip: 192.168.0.103, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (266832) ZIGBEE_COORDINATOR: ✅ WiFi: 192.168.0.103[0m
+[0;33mW (267492) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (267492) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (267492) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (267492) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;33mW (268502) ZIGBEE_COORDINATOR: ⛔ Ajuste M1 — MQTT off[0m
+[0;33mW (268502) ZIGBEE_COORDINATOR: ⛔ Ajuste M2 — MQTT off[0m
+[0;33mW (268502) ZIGBEE_COORDINATOR: ⛔ Ajuste M3 — MQTT off[0m
+[0;33mW (268502) ZIGBEE_COORDINATOR: ⛔ Ajuste M4 — MQTT off[0m
+[0;32mI (268902) ZIGBEE_COORDINATOR: 📌 MQTT conectado + inscrito[0m
+[0;32mI (268922) ZIGBEE_COORDINATOR: 🖥 Mesa 1: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (268932) ZIGBEE_COORDINATOR: 🖥 Mesa 2: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (268942) ZIGBEE_COORDINATOR: 🖥 Mesa 3: Modo personalizado (sem mudança, ignorando)[0m
+[0;32mI (268952) ZIGBEE_COORDINATOR: 🖥 Mesa 4: Modo personalizado (sem mudança, ignorando)[0m
+[0;33mW (269512) ZIGBEE_COORDINATOR: ⚠ Lux M3 desatualizado[0m
+[0;33mW (269512) ZIGBEE_COORDINATOR: ⚠ Lux M4 desatualizado[0m
